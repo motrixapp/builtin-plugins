@@ -164,8 +164,9 @@ re-encoding. Choose MP4 or MKV, keep the originals, follow progress, or cancel.
 Open its **Operations** tab, or select two completed single-file downloads.
 Configure FFmpeg in **Settings → Integration → Media Tools** first.
 
-It is **not bundled with Motrix**. It requires `>=2.0.0-beta.48 <3.0.0`;
-Motrix beta.48 includes the declarative plugin operations used by this plugin.
+It is **not bundled with Motrix**. It requires `>=2.0.0-beta.48 <3.0.0`.
+Use [Motrix 2.0.0](https://motrix.app/download/) or a compatible newer release.
+Beta.48 was the first release with the required declarative plugin operations.
 The published SDK 2.2.0 supplies the build-time API and manifest schema;
 installing it does not add support to an older host.
 Read the [plugin guide](plugins/motrix.media-merge/README.md) for compatibility,

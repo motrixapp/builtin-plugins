@@ -126,7 +126,7 @@
 
 按需安装的官方插件，将视频和音频合成为一个文件，无需重新编码。可以选择 MP4 或 MKV，保留源文件、查看进度或取消操作。从插件的 **操作** 页进入，也可以选中两个已完成的单文件下载。使用前先在 **设置 → 集成 → 媒体工具** 中配置 FFmpeg。
 
-此插件 **默认不随 Motrix 安装**，要求宿主版本为 `>=2.0.0-beta.48 <3.0.0`。Motrix beta.48 已包含本插件所需的声明式操作机制。已发布的 SDK 2.2.0 提供构建所需的 API 和清单 schema，安装 SDK 不会让旧宿主获得新机制。版本要求、Server 文件选择、日志和发布前提见[插件指南](plugins/motrix.media-merge/README.zh-CN.md)。
+此插件 **默认不随 Motrix 安装**，要求宿主版本为 `>=2.0.0-beta.48 <3.0.0`。推荐使用 [Motrix 2.0.0 正式版](https://motrix.app/zh/download/) 或兼容的后续版本；beta.48 是首个包含所需声明式操作机制的已发布版本。已发布的 SDK 2.2.0 提供构建所需的 API 和清单 schema，安装 SDK 不会让旧宿主获得新机制。版本要求、Server 文件选择、日志和发布前提见[插件指南](plugins/motrix.media-merge/README.zh-CN.md)。
 
 ## 在 Motrix 中使用
 

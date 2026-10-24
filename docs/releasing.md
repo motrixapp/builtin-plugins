@@ -21,11 +21,12 @@ the app so it picks it up. Optional plugins, including `motrix.media-merge`,
 must remain out of `scripts/builtins.lock.json`. Release them through the same
 signing workflow and publish their verified package in `plugin-registry`.
 
-For Media Merge, first confirm the released minimum host version contains
-[Motrix #2308](https://github.com/agalwood/Motrix/pull/2308). Its initial minimum
-is planned as `2.0.0-beta.47`; adjust the manifest and directory entry together
-if the host feature ships later. The unsigned local build is not a registry
-install package: the entry's URL, SHA-256, size, and signature must come from
+For Media Merge, use [Motrix 2.0.0](https://motrix.app/download/) or a compatible
+newer release below 3.0.0. The minimum host version is `2.0.0-beta.48`, the first
+release containing the required plugin operations capabilities from
+[Motrix #2308](https://github.com/agalwood/Motrix/pull/2308). Keep the manifest and
+directory entry aligned if new capabilities require a later host version.
+The unsigned local build is not a registry install package: the entry's URL, SHA-256, size, and signature must come from
 the verified release via `entry:from-release`.
 
 ## Release process
