@@ -3,7 +3,7 @@
   "manifestVersion": 1,
   "id": "motrix.filename-template",
   "name": "%name%",
-  "version": "1.1.1",
+  "version": "1.2.0",
   "description": "%description%",
   "categories": ["post-action"],
   "engines": { "motrix": ">=2.0.0 <3.0.0" },
@@ -17,6 +17,11 @@
       {
         "id": "motrix.filename-template.preview",
         "title": "%cmd.preview%",
+        "public": false
+      },
+      {
+        "id": "motrix.filename-template.previewBatch",
+        "title": "%cmd.previewBatch%",
         "public": false
       }
     ],

@@ -93,6 +93,19 @@ keep their original names because the extension is appended separately.
   filename. The internal `motrix.filename-template.preview` command returns
   the output plus validation diagnostics for settings UIs.
 
+**Batch rename in New Task**
+
+In Motrix versions with the **Batch rename** switch, paste at least two
+HTTP(S) or FTP links. Enter a complete filename with one counter, including
+the extension you want to save. For example, `Track-(01+2).mp3` produces
+`Track-01.mp3`, `Track-03.mp3`, and `Track-05.mp3`. Use `(10-)` to count
+down from 10 or `(001+)` for three-digit numbering. The default step is one.
+Magnet links and invalid lines do not consume numbers.
+
+The private `motrix.filename-template.previewBatch` command takes a rule
+and a file count. Motrix assigns the previewed names in link order before
+starting the downloads. These names take priority over the global template.
+
 ## 🔗 Page Scraper
 
 *Plugin ID: `motrix.scraper-hook`*

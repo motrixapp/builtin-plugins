@@ -6,6 +6,7 @@ import {
   lifecycle,
   log,
 } from 'motrix:plugin-api'
+import { previewBatch } from './batch'
 import { renderTemplateDetailed, type TemplateCtx } from './template-engine'
 
 const DEFAULT_TEMPLATE = '{{title}}'
@@ -118,6 +119,10 @@ commands.register('motrix.filename-template.preview', async (raw) => {
     })),
   }
 })
+
+commands.register('motrix.filename-template.previewBatch', async (args) =>
+  previewBatch(args)
+)
 
 lifecycle.onDeactivate(async () => {
   log.info('shutting down filename-template')
